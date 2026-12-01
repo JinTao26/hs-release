@@ -1,7 +1,7 @@
 {
-  "versionCode": 48,
-  "versionName": "0.11.7",
-  "apkUrl": "https://aka.doubaocdn.com/s/Gm1iUgfPjx",
-  "notes": "跟随模式新增\u300c起伏放大\u300d：把这一段内容里的小起伏铺成明显的档位差，不用再靠调权重。",
-  "size": 19130380
+  "versionCode": 50,
+  "versionName": "0.11.9",
+  "apkUrl": "https://aka.doubaocdn.com/s/2XulUrRU2A",
+  "notes": "悬浮窗默认开启；可以收到屏幕边缘成窄条；新增寸止，一按立刻停、再按继续。",
+  "size": 19135540
 }
