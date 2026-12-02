@@ -1,7 +1,7 @@
 {
-  "versionCode": 50,
-  "versionName": "0.11.9",
-  "apkUrl": "https://aka.doubaocdn.com/s/2XulUrRU2A",
-  "notes": "悬浮窗默认开启；可以收到屏幕边缘成窄条；新增寸止，一按立刻停、再按继续。",
-  "size": 19135540
+  "versionCode": 51,
+  "versionName": "0.12.0",
+  "apkUrl": "https://aka.doubaocdn.com/s/W7vUkKVQtV",
+  "notes": "修掉画面动作关不住的问题；停录屏后画面信号会自动衰减到 0；设置页新增画面动作 / 节拍锁开关。",
+  "size": 19137404
 }
