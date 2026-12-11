@@ -1,7 +1,7 @@
 {
-  "versionCode": 51,
-  "versionName": "0.12.0",
-  "apkUrl": "https://aka.doubaocdn.com/s/W7vUkKVQtV",
-  "notes": "修掉画面动作关不住的问题；停录屏后画面信号会自动衰减到 0；设置页新增画面动作 / 节拍锁开关。",
-  "size": 19137404
+  "versionCode": 53,
+  "versionName": "0.12.2",
+  "apkUrl": "https://aka.doubaocdn.com/s/Si6rCDseXh",
+  "size": 19145432,
+  "notes": "伸缩改成按行程卡点：0~99 是速度，位移=∫速度dt，现在算出行程，让伸缩正好在拍点顶到尽头。新增冲程标定（满程时间/回程时间/回弹）；悬浮窗显示行程。"
 }
