@@ -1,7 +1,7 @@
 {
-  "versionCode": 54,
-  "versionName": "0.12.3",
-  "apkUrl": "https://aka.doubaocdn.com/s/rNftY0JTYA",
-  "size": 19145736,
-  "notes": "修停止不可靠：STOP 帧清空积压队列并连发三次；寸止按钮状态改为跟随真实状态；伸缩不再因为「已到底」被反复断电，改成按「还早/回位/推」三段窗口调度；写入频率回落。"
+  "versionCode": 55,
+  "versionName": "0.12.4",
+  "apkUrl": "https://aka.doubaocdn.com/s/QF5ZYjEOfD",
+  "size": 19148068,
+  "notes": "撞击灵敏度可调：新增阈值（dB）与最小间隔滑杆，修复重构后冷却计时器从未生效导致撞击过于频繁的问题。"
 }
