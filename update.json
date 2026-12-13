@@ -1,7 +1,7 @@
 {
-  "versionCode": 56,
-  "versionName": "0.12.5",
-  "apkUrl": "https://aka.doubaocdn.com/s/NV3TGVAXLE",
-  "size": 19150500,
-  "notes": "撞击来源拆成两个开关（拍点预测 / 突增）；拍点预测也受最小间隔约束；动态判定窗口从 2.5s 收紧到 1.2s；新增可选的「按深度跟随」与「最大深度」。"
+  "versionCode": 57,
+  "versionName": "0.12.6",
+  "apkUrl": "https://aka.doubaocdn.com/s/8YkDi8EMZS",
+  "size": 19151176,
+  "notes": "没声音立刻停：静音超过 90ms 直接发全 0 并清行程，不再等电平包络衰减和 200ms 保活；静音计时改为按音频时长累计，块级（约 10ms）更新。"
 }
