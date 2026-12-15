@@ -1,7 +1,7 @@
 {
-  "versionCode": 57,
-  "versionName": "0.12.6",
-  "apkUrl": "https://aka.doubaocdn.com/s/8YkDi8EMZS",
-  "size": 19151176,
-  "notes": "没声音立刻停：静音超过 90ms 直接发全 0 并清行程，不再等电平包络衰减和 200ms 保活；静音计时改为按音频时长累计，块级（约 10ms）更新。"
+  "versionCode": 58,
+  "versionName": "0.12.7",
+  "apkUrl": "https://aka.doubaocdn.com/s/q29ulpPyrO",
+  "size": 19152484,
+  "notes": "震动与扭动改为事件驱动：平时为 0，只在重音或拍点亮一记然后衰减（震动 140ms、扭动 360ms）；设置里可关闭恢复连续跟随。"
 }
