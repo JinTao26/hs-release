@@ -1,7 +1,7 @@
 {
-  "versionCode": 71,
-  "versionName": "0.12.20",
-  "apkUrl": "https://aka.doubaocdn.com/s/wlZdlfVctc",
+  "versionCode": 72,
+  "versionName": "0.12.21",
+  "apkUrl": "https://aka.doubaocdn.com/s/m71VY5IIQj",
   "size": 26700182,
-  "notes": "设置里新增「AI 场景跟随（实验）」开关，默认关：原来的跟随手感不变；打开后本地模型会识别娇喘/喘息和撞击，认出来给满强度，其它内容减半但起伏照旧，觉得不合适随时关掉。"
+  "notes": "传统跟随（AI 场景跟随关）的输出与 0.12.16 完全一致，并加了兜底：AI 没开时场景增益恒为 1。修复 App 内检查更新可能读到 5 分钟缓存、更新后仍是旧版的问题。"
 }
