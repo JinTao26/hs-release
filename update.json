@@ -1,7 +1,7 @@
 {
-  "versionCode": 68,
-  "versionName": "0.12.17",
-  "apkUrl": "https://aka.doubaocdn.com/s/buC5cOA4Nn",
-  "size": 26922928,
-  "notes": "加了本地场景识别（YAMNet）：能从声音里分辨娇喘、喘息这类人声和撞击声。命中时响应放开到最大，普通说话、背景音只保留很弱的跟随，不会动不动就动起来。毫秒级的卡拍仍由原来的起音检测负责。"
+  "versionCode": 69,
+  "versionName": "0.12.18",
+  "apkUrl": "https://aka.doubaocdn.com/s/pDRqr54EUW",
+  "size": 26700182,
+  "notes": "场景识别改到后台线程跑，不再拖慢音频处理，卡拍更稳；停止录屏或切模式时会清掉上一段的人声记忆，下次开播不会沿用上一次的高响应；识别模型出问题时自动退回普通跟随，不会一直没反应；音频读取失败时会彻底释放录屏和录音。"
 }
