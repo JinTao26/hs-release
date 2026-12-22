@@ -1,7 +1,7 @@
 {
-  "versionCode": 72,
-  "versionName": "0.12.21",
-  "apkUrl": "https://aka.doubaocdn.com/s/m71VY5IIQj",
+  "versionCode": 73,
+  "versionName": "0.12.22",
+  "apkUrl": "https://aka.doubaocdn.com/s/U90OUT7OLA",
   "size": 26700182,
-  "notes": "传统跟随（AI 场景跟随关）的输出与 0.12.16 完全一致，并加了兜底：AI 没开时场景增益恒为 1。修复 App 内检查更新可能读到 5 分钟缓存、更新后仍是旧版的问题。"
+  "notes": "震动和扭动加了事件限频：同一次爆点只算一次（至少间隔 200ms 才接下一记），不再被连续几声一顿一顿地续上；伸缩的撞击和卡拍不受影响。"
 }
