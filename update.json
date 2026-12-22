@@ -1,7 +1,7 @@
 {
-  "versionCode": 69,
-  "versionName": "0.12.18",
-  "apkUrl": "https://aka.doubaocdn.com/s/pDRqr54EUW",
+  "versionCode": 70,
+  "versionName": "0.12.19",
+  "apkUrl": "https://aka.doubaocdn.com/s/02yXoEdKTD",
   "size": 26700182,
-  "notes": "场景识别改到后台线程跑，不再拖慢音频处理，卡拍更稳；停止录屏或切模式时会清掉上一段的人声记忆，下次开播不会沿用上一次的高响应；识别模型出问题时自动退回普通跟随，不会一直没反应；音频读取失败时会彻底释放录屏和录音。"
+  "notes": "先把 AI 场景识别默认关掉，三路响应恢复成之前的手感（强弱起伏回来）；这个功能先保留在代码里继续打磨，调顺了再单独开放。"
 }
