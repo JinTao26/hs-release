@@ -1,7 +1,7 @@
 {
-  "versionCode": 73,
-  "versionName": "0.12.22",
-  "apkUrl": "https://aka.doubaocdn.com/s/U90OUT7OLA",
+  "versionCode": 74,
+  "versionName": "0.12.23",
+  "apkUrl": "https://aka.doubaocdn.com/s/9dUqg9lMxf",
   "size": 26700182,
-  "notes": "震动和扭动加了事件限频：同一次爆点只算一次（至少间隔 200ms 才接下一记），不再被连续几声一顿一顿地续上；伸缩的撞击和卡拍不受影响。"
+  "notes": "修复 App 内检查更新后下载、安装没反应：下载时会实时显示百分比；之前下坏的安装包会自动重下；没开「安装未知应用」会先带你去系统设置；失败提示现在会标红显示。"
 }
