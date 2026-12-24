@@ -1,7 +1,7 @@
 {
-  "versionCode": 75,
-  "versionName": "0.12.24",
-  "apkUrl": "https://aka.doubaocdn.com/s/cjNvliVagW",
+  "versionCode": 76,
+  "versionName": "0.12.25",
+  "apkUrl": "https://aka.doubaocdn.com/s/t650D8B66S",
   "size": 26700182,
-  "notes": "震动和扭动恢复到 0.12.16 的手感：一个爆点里连续的重音会把两路脉冲续上，不再被 200ms 限频压成几乎不动；伸缩的撞击和卡拍不变。"
+  "notes": "修伸缩「有事件也不动」：以前电平一高行程就顶死在尽头，机构把后续速度指令全吃掉了。现在顶到头会先松回来再推，伸缩能一直有位移，撞击也能正常触发。"
 }
