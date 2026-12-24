@@ -1,7 +1,7 @@
 {
-  "versionCode": 74,
-  "versionName": "0.12.23",
-  "apkUrl": "https://aka.doubaocdn.com/s/9dUqg9lMxf",
+  "versionCode": 75,
+  "versionName": "0.12.24",
+  "apkUrl": "https://aka.doubaocdn.com/s/cjNvliVagW",
   "size": 26700182,
-  "notes": "修复 App 内检查更新后下载、安装没反应：下载时会实时显示百分比；之前下坏的安装包会自动重下；没开「安装未知应用」会先带你去系统设置；失败提示现在会标红显示。"
+  "notes": "震动和扭动恢复到 0.12.16 的手感：一个爆点里连续的重音会把两路脉冲续上，不再被 200ms 限频压成几乎不动；伸缩的撞击和卡拍不变。"
 }
