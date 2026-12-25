@@ -1,7 +1,7 @@
 {
-  "versionCode": 76,
-  "versionName": "0.12.25",
-  "apkUrl": "https://aka.doubaocdn.com/s/t650D8B66S",
+  "versionCode": 77,
+  "versionName": "0.12.26",
+  "apkUrl": "https://aka.doubaocdn.com/s/eTixiLADvj",
   "size": 26700182,
-  "notes": "修伸缩「有事件也不动」：以前电平一高行程就顶死在尽头，机构把后续速度指令全吃掉了。现在顶到头会先松回来再推，伸缩能一直有位移，撞击也能正常触发。"
+  "notes": "把「顶到头就松回来」的修复也覆盖到关掉「撞到尽头卡点」和「按深度跟随」这两种设置，避免这两种情况下伸缩又顶死在尽头不动。"
 }
