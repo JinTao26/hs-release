@@ -1,7 +1,7 @@
 {
-  "versionCode": 77,
-  "versionName": "0.12.26",
-  "apkUrl": "https://aka.doubaocdn.com/s/eTixiLADvj",
+  "versionCode": 78,
+  "versionName": "0.12.27",
+  "apkUrl": "https://aka.doubaocdn.com/s/hn61r89S9h",
   "size": 26700182,
-  "notes": "把「顶到头就松回来」的修复也覆盖到关掉「撞到尽头卡点」和「按深度跟随」这两种设置，避免这两种情况下伸缩又顶死在尽头不动。"
+  "notes": "修了几处小毛病：首页“刺激/真人”按了停止、或去设置里断开设备之后，按钮不会再残留高亮，不用再点两次才能重新开始；寸止后马上恢复不会再补推一下；换新视频时开头一秒不再受上一个视频的响度/人声影响。"
 }
