@@ -1,7 +1,7 @@
 {
-  "versionCode": 79,
-  "versionName": "0.12.28",
-  "apkUrl": "https://aka.doubaocdn.com/s/6Up2EM6GGh",
+  "versionCode": 80,
+  "versionName": "0.12.29",
+  "apkUrl": "https://aka.doubaocdn.com/s/oACgZf6L7Z",
   "size": 26700182,
-  "notes": "修了一处体感问题：激烈模式下寸止过后再点继续（或停了很久再重新开播），开头不会再先“软”近一秒；换视频后扭动也不会重放上一段结尾的旧动作。"
+  "notes": "修了一处体感问题：看视频暂停或缓冲几秒后再继续，开头不会再先“软”近一秒；断流恢复后扭动也不会重放上一段结尾的旧动作。"
 }
