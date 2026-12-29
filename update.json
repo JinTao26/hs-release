@@ -1,7 +1,7 @@
 {
-  "versionCode": 80,
-  "versionName": "0.12.29",
-  "apkUrl": "https://aka.doubaocdn.com/s/oACgZf6L7Z",
-  "size": 26700182,
-  "notes": "修了一处体感问题：看视频暂停或缓冲几秒后再继续，开头不会再先“软”近一秒；断流恢复后扭动也不会重放上一段结尾的旧动作。"
+  "versionCode": 81,
+  "versionName": "0.12.30",
+  "apkUrl": "https://aka.doubaocdn.com/s/WUL42dCuLN",
+  "size": 32675246,
+  "notes": "「AI 场景跟随（实验）」现在看屏幕画面识别（本地模型，不联网）：画面是亲密内容时给满强度，切到普通画面会压到四成左右、慢 1~2 秒跟上。默认仍然是关，可在 设置 → 信号开关 里打开。"
 }
